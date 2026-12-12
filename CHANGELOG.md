@@ -30,7 +30,16 @@ The site (site/assets/site.js, parseChangelog) reads the release headings,
 introductions and recap lines too.
 Add each release's notes here when it is tagged (docs/sjk.md "Releases").
 -->
-## Unreleased
+## 2026.1212.1 (Beta) | 12/12/2026
+
+The menus come alive: glass, light under the pointer and counting numbers everywhere, with new colour moods, a smarter server browser and Settings search.
+
+> Menus: Buttons press and ripple, a soft light follows the pointer, numbers count up and names resolve; Settings > Interface > Menu effects turns it all off.
+> Colour moods: Give the game a look, from Cinema and Golden hour to Neon and Noir, as strong as you like.
+> Server browser: The search now finds your friends by name, plus game types, mods and addresses.
+> Settings: Search with the words you use, see where each result lives, and list every setting you changed.
+> Tactical mode: Choose how much of a server's texture swaps go, from Minimal to Max.
+> Fewer stutters: New player models and saber hilts load in the background instead of freezing the game.
 
 = ui_effects: Menu effects: buttons that press and shimmer, a lamp and lights under the pointer, counting credits and names that resolve; off keeps the menus still.
 

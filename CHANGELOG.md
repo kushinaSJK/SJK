@@ -32,6 +32,21 @@ Add each release's notes here when it is tagged (docs/sjk.md "Releases").
 -->
 ## Unreleased
 
+- Rig models: an `outline` line in the manifest gives a model a toon outline, as anime models have, round every surface or one material in its own width and colour (or none), following the silhouette from every side and moving with the hair and cloth _(Kushina)_
+- Rig models: a `dynamic` line can say `inertia`, so hair, tails and cloth swing on when the player stops from a run, are left behind as they start, jump or cut sideways, drop on and bounce as they land and fly out as they turn _(Kushina)_
+- Rig models: a `dynamic` line can say `vary`, so its locks of hair no longer swing in lockstep: each takes its own tempo and comes in a little earlier or later, while still resting where it did _(Kushina)_
+
+## 2026.1212.1 (Beta) | 12/12/2026
+
+The menus come alive: glass, light under the pointer and counting numbers everywhere, with new colour moods, a smarter server browser and Settings search.
+
+> Menus: Buttons press and ripple, a soft light follows the pointer, numbers count up and names resolve; Settings > Interface > Menu effects turns it all off.
+> Colour moods: Give the game a look, from Cinema and Golden hour to Neon and Noir, as strong as you like.
+> Server browser: The search now finds your friends by name, plus game types, mods and addresses.
+> Settings: Search with the words you use, see where each result lives, and list every setting you changed.
+> Tactical mode: Choose how much of a server's texture swaps go, from Minimal to Max.
+> Fewer stutters: New player models and saber hilts load in the background instead of freezing the game.
+
 = ui_effects: Menu effects: buttons that press and shimmer, a lamp and lights under the pointer, counting credits and names that resolve; off keeps the menus still.
 
 - Community holosigns (TempleNight, Qira's Lounge, The Council, Kinter) are drawn as their maps intend again, glowing signs instead of flat opaque pictures: a shortened `rgbGen wave` keeps its shader, as in base JA _(Sol)_
@@ -39,14 +54,11 @@ Add each release's notes here when it is tagged (docs/sjk.md "Releases").
 - Shaders with a `random` wave flicker randomly as in base JA, instead of pulsing like a sine wave _(Sol, after base JA)_
 - Esc menu: the server's name, map and mode show once, in the match part at the right, the map and mode in white; the line over it is gone _(Kushina, PR #495)_
 - Surfaces whose shader uses vertex colours (`rgbGen vertex`) take their vertex transparency, as in base JA _(Sol, after base JA)_
-- Rig models: an `outline` line in the manifest gives a model a toon outline, as anime models have, round every surface or one material in its own width and colour (or none), following the silhouette from every side and moving with the hair and cloth _(Kushina)_
 - Smaller session logs: shader conflicts are summed up per archive, a stock emote rig that does not fit is tried once, and blank centre prints are no longer logged _(Sol)_
 - No more stutter when a player joins with, or picks, a saber hilt not seen yet on the map: hilts load in the background like player models, the saber on a plain hilt for that moment _(Kushina, PR #500)_
-- Rig models: a `dynamic` line can say `inertia`, so hair, tails and cloth swing on when the player stops from a run, are left behind as they start, jump or cut sideways, drop on and bounce as they land and fly out as they turn _(Kushina)_
 - Status bar: your toys now stand on the left; Settings > HUD > Status bar can put them back on the right (`cg_statusBarToysSide`), make the bar smaller or larger (`cg_statusBarSize`) and pick a clear, glass or dark background (`cg_statusBarGlass`); the match's time left now sits on the left too, after your score _(Sol)_
 - FPS readout: Settings > HUD > Frame times under FPS (`cg_drawFPSDetails`) off leaves only the number, like 142fps, and the readout no longer shows over the menus _(Kushina, PR #496)_
 - Tactical mode: choose from which level servers' texture swaps (remaps) go: Minimal, Medium, Max or never (`cg_tacticalRemaps`, Settings > Game options > Tactical hides remaps). They go and come back at once, in duels too, without touching your own remap settings _(Sol, after Creo's idea)_
-- Rig models: a `dynamic` line can say `vary`, so its locks of hair no longer swing in lockstep: each takes its own tempo and comes in a little earlier or later, while still resting where it did _(Kushina)_
 - Tactical Minimal also hides playstyle badges, and Medium hides feats _(Sol)_
 - Rig models: a `dynamic` line can say `hands`, so hair and cloth are kept out of the hands and fingers as well as the arms _(Kushina, PR #481)_
 - Settings > Maps and remaps lists the maps you set without or with remaps; delete a name there to unblock it, no console needed _(Sol)_
@@ -60,6 +72,7 @@ Add each release's notes here when it is tagged (docs/sjk.md "Releases").
 - Settings: each search result says where it lives (for example "HUD > Nameplates"), and searches of several words work in any order ("size nameplate") _(Sol)_
 - Models: a shader stage can say `warmSkin`, so skin catches light softly and warmly instead of looking like painted plastic, toon shading included _(Kushina, PR #486)_
 - Settings: the new Changed chip (or searching "changed") lists every setting you moved from its default, each with its reset _(Sol)_
+- Rig models (Solfox and the other glTF models) show on the loading screen and in the menus' stage instead of Kyle, the model that drives them _(Sol)_
 - Settings: a search that finds key bindings (like "lowjump") counts them on Key bindings; Enter or a click opens them with your search _(Sol)_
 - Models: a shader stage can say `hairSheen`, so hair catches a band of light across its strands, hard-edged under toon shading _(Kushina, PR #488)_
 - Models: a shader stage can say `eyeGlint`, so an eye catches a small light that follows the viewer _(Kushina, PR #489)_
